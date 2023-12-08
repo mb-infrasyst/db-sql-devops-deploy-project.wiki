@@ -12,3 +12,8 @@ Welcome to the db-sql-devops-deploy-project wiki!
 
 ![image](https://github.com/mb-infrasyst/db-sql-devops-deploy-project/assets/45152194/b32ac0ee-e055-4dca-847a-f3b22fbd3769)
 
+
+
+This POC is base on the following tutorial:
+https://medium.com/@sumindaniro/use-azure-devops-to-deploy-an-azure-sql-database-2c79570829cf
+
