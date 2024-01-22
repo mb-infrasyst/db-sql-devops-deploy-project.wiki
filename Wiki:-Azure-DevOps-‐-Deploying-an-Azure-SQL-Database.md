@@ -13,7 +13,7 @@ Description: After editing, push your code to a GitHub repository.
 
 3. Verifying Continuous Integration (CI) Success in Azure DevOps <br>
 Description: Confirm that the CI pipeline in Azure DevOps runs successfully. Code is scanned for secrets using GitGuardian and Mend Bolt extension for security vulnerabilities.
-![image](https://github.com/mb-infrasyst/db-sql-devops-deploy-project/assets/45152194/305d15ea-2bec-4c94-83e4-8c417a6cbd29)
+![image](https://github.com/mb-infrasyst/db-sql-devops-deploy-project/assets/45152194/a65b227f-5765-4c1b-b214-c10197918a75)
 &nbsp;&nbsp;&nbsp;&nbsp;![image](https://github.com/mb-infrasyst/db-sql-devops-deploy-project/assets/45152194/c4cca0b3-3335-49eb-bdc1-a8c6c6137446)
 
 
