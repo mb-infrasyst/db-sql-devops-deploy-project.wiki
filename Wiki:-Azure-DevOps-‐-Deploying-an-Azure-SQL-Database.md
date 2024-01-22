@@ -19,11 +19,14 @@ Description: Confirm that the CI pipeline in Azure DevOps runs successfully.
 Description: Confirm the successful execution of the CD pipeline in Azure DevOps.
 ![image](https://github.com/mb-infrasyst/db-sql-devops-deploy-project/assets/45152194/6f266d6d-7b54-4add-8c4f-145c7c8a4d60)
 &nbsp;&nbsp;&nbsp;&nbsp;![image](https://github.com/mb-infrasyst/db-sql-devops-deploy-project/assets/45152194/3590ceda-63a9-41c3-b405-2a7b89f20b4f)
+
+6. Validating Deployment
+Description: Authenticate the deployment with an Azure SQL query. <br>
 ![image](https://github.com/mb-infrasyst/db-sql-devops-deploy-project/assets/45152194/b32ac0ee-e055-4dca-847a-f3b22fbd3769)
 
-
+Conclusion <br>
+This comprehensive guide demonstrates the process for deploying an Azure SQL Database, highlighting the effective use of Azure DevOps for automation and reliability.
 
 This POC is base on the following tutorial:
-
 https://medium.com/@sumindaniro/use-azure-devops-to-deploy-an-azure-sql-database-2c79570829cf
 
