@@ -4,7 +4,7 @@ Introduction
 This wiki provides a step-by-step guide on deploying an Azure SQL Database using Azure DevOps. It covers essential stages including code editing in Visual Studio Code, setting up CI/CD pipelines in Azure DevOps, and validating the deployment with an Azure SQL query.
 
 1. Code Preparation in Visual Studio Code <br>
-Description: Begin by writing and editing your database table in Visual Studio Code.
+Description: Begin by writing and editing your database table in Visual Studio Code. Added TestColumn3 to Customer table.
 ![image](https://github.com/mb-infrasyst/db-sql-devops-deploy-project/assets/45152194/101adb0f-0c53-457b-b0db-82f6e84c8362)
 
 2. Pushing Code to GitHub <br>
