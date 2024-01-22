@@ -1,5 +1,8 @@
 ### Welcome to the db-sql-devops-deploy-project wiki!
 
+Introduction
+This wiki provides a step-by-step guide on deploying an Azure SQL Database using Azure DevOps. It covers essential stages including code editing in Visual Studio Code, setting up CI/CD pipelines in Azure DevOps, and validating the deployment with an Azure SQL query.
+
 ![image](https://github.com/mb-infrasyst/db-sql-devops-deploy-project/assets/45152194/101adb0f-0c53-457b-b0db-82f6e84c8362)
 
 ![image](https://github.com/mb-infrasyst/db-sql-devops-deploy-project/assets/45152194/0ea7fee1-515f-49ae-9b3f-e649be60106c)
