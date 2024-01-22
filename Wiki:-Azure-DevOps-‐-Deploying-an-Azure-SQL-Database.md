@@ -27,6 +27,6 @@ Description: Authenticate the deployment with an Azure SQL query. <br>
 Conclusion <br>
 This comprehensive guide demonstrates the process for deploying an Azure SQL Database, highlighting the effective use of Azure DevOps for automation and reliability.
 
-This POC is base on the following tutorial:
+This POC is base on the following tutorial: <br>
 https://medium.com/@sumindaniro/use-azure-devops-to-deploy-an-azure-sql-database-2c79570829cf
 
