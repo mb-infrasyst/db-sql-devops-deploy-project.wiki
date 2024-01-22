@@ -11,6 +11,8 @@ Description: Begin by writing and editing your database table in Visual Studio C
 Description: After editing, push your code to a GitHub repository.
 ![image](https://github.com/mb-infrasyst/db-sql-devops-deploy-project/assets/45152194/0ea7fee1-515f-49ae-9b3f-e649be60106c)
 
+3. Verifying Continuous Integration (CI) Success in Azure DevOps <br>
+Description: Confirm that the CI pipeline in Azure DevOps runs successfully.
 ![image](https://github.com/mb-infrasyst/db-sql-devops-deploy-project/assets/45152194/305d15ea-2bec-4c94-83e4-8c417a6cbd29)
 
 ![image](https://github.com/mb-infrasyst/db-sql-devops-deploy-project/assets/45152194/6f266d6d-7b54-4add-8c4f-145c7c8a4d60)
