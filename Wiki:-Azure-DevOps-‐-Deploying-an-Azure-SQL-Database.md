@@ -30,6 +30,6 @@ Conclusion: <br>
 This guide meticulously outlines the deployment process of an Azure SQL Database, underscoring the strategic use of Azure DevOps for enhanced automation and operational reliability.
 
 Reference:
-This Proof of Concept (POC) is based on the following tutorial:
+This Proof of Concept (POC) is based on the following tutorial: <br>
 https://medium.com/@sumindaniro/use-azure-devops-to-deploy-an-azure-sql-database-2c79570829cf
 
